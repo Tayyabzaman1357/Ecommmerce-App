@@ -9,14 +9,68 @@ app.use(express.json());
 const PORT = 3000;
 
 // Dummy Database
-let products = [
+const products = [
   {
     id: 1,
     title: "iPhone 15",
     price: 200000,
     description: "Latest Apple Phone"
+  },
+  {
+    id: 2,
+    title: "Samsung Galaxy S24",
+    price: 180000,
+    description: "Flagship Android Phone"
+  },
+  {
+    id: 3,
+    title: "MacBook Air M2",
+    price: 350000,
+    description: "Lightweight Apple Laptop"
+  },
+  {
+    id: 4,
+    title: "Dell XPS 13",
+    price: 300000,
+    description: "Premium Windows Laptop"
+  },
+  {
+    id: 5,
+    title: "Sony WH-1000XM5",
+    price: 65000,
+    description: "Noise Cancelling Headphones"
+  },
+  {
+    id: 6,
+    title: "Apple Watch Series 9",
+    price: 120000,
+    description: "Smartwatch with health tracking"
+  },
+  {
+    id: 7,
+    title: "iPad Pro",
+    price: 220000,
+    description: "Professional Apple Tablet"
+  },
+  {
+    id: 8,
+    title: "Canon EOS R50",
+    price: 210000,
+    description: "Mirrorless Camera"
+  },
+  {
+    id: 9,
+    title: "PlayStation 5",
+    price: 160000,
+    description: "Gaming Console"
+  },
+  {
+    id: 10,
+    title: "Nike Air Jordan",
+    price: 45000,
+    description: "Premium Sneakers"
   }
-];
+]
 
 
 // READ ALL PRODUCTS
