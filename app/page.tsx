@@ -12,7 +12,7 @@ type Product = {
 
 export default function Home() {
 
-  const API = "https://ecommerce-app-umber-seven.vercel.app"
+  const API = "https://ecommerce-app-backend-drab.vercel.app/"
 
   const [products, setProducts] = useState<Product[]>([])
   const [title, setTitle] = useState("")
